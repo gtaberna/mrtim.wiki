@@ -16,6 +16,7 @@
 * eyes
 * skin
 
+<br /><img src="https://github.com/gtaberna/mrtim/blob/master/user_manual/mrtim_segm.png" alt="MR-TIM_logo" width="800"/>
 
 
 ## Software requirements
