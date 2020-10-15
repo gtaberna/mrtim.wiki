@@ -1,1 +1,0 @@
-<img src="https://github.com/gtaberna/mrtim/blob/master/logo/mrtim_icon.png" alt="MR-TIM_icon" width="250"/>
