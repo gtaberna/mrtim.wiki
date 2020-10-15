@@ -100,3 +100,5 @@ The batch editor provides a complete description of each input and parameter, as
 <br /><img src="https://github.com/gtaberna/mrtim/blob/master/user_manual/mrtim_output.png" alt="MR-TIM_output" width="700"/>
 
 *Sample anatomy_prepro_segment.nii image*
+
+<br /><img src="https://github.com/gtaberna/mrtim/blob/master/logo/mrtim_icon.png" alt="MR-TIM_icon" width="150"/>
