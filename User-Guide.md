@@ -1,9 +1,10 @@
 <img src="https://github.com/gtaberna/mrtim/blob/master/logo/mrtim_logo.png" alt="MR-TIM_logo" width="300"/>
 
-<br />**MR-TIM: MR-based head tissue modelling - USER GUIDE** \
-**----------------------------------------------------------**
+<br />**MR-TIM: MR-based head tissue modelling** \
+**-------------------------------------------** \
+**:: USER GUIDE ::**
 
-MR-TIM is open source MATLAB software for whole-head tissue modelling of T1-weighted structural magnetic resonance (MR) images in 12 classes:
+<br />MR-TIM is open source MATLAB software for whole-head tissue modelling of T1-weighted structural magnetic resonance (MR) images in 12 classes:
 * brain gray matter (GM)
 * cerebellar GM
 * brain white matter (WM)
@@ -76,7 +77,7 @@ The batch editor provides a complete description of each input and parameter, as
     * No
 
 
-### Output files
+## Output files
 * ***anatomy_prepro.nii***: pre-processed MR image, after Step 1
 * ***anatomy_prepro_tpm.nii***: 4D image including the TPMs in individual space
 * ***anatomy_prepro_segment.nii***: tissue classification image, with voxel values in the range 0 to 12 (optionally, label -1 if *Gap filling* parameter was set to *No*)
@@ -96,5 +97,6 @@ The batch editor provides a complete description of each input and parameter, as
     * -1: gap (no classification)
 * ***single-tissue masks***: binary masks for each tissue label, saved in *.nii* format in *output_directory/tissue_masks* subfolder
 
-<img src="https://github.com/gtaberna/mrtim/blob/master/user_manual/mrtim_output.png" alt="MR-TIM_output" width="800"/>
-*Sample* anatomy_prepro_segment.nii *image*
+<br /><img src="https://github.com/gtaberna/mrtim/blob/master/user_manual/mrtim_output.png" alt="MR-TIM_output" width="700"/>
+
+*Sample anatomy_prepro_segment.nii image*
