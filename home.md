@@ -29,6 +29,8 @@ It is intended as a toolbox for SPM12 software package ([download here](http://w
 ## Installation and initialization
 You can download the latest version of MR-TIM from Github ([here](https://github.com/gtaberna/mrtim)) or from NITRC repository ([here](https://www.nitrc.org/projects/mr-tim)).
 
+** **!! NOTE:** when downloading MR-TIM from Github, first unzip the NIFTI files in *MRTIM/external/NET/template/tissues_MNI* folder **!!** **
+
 Unzip *MRTIM* folder, if needed, then open MATLAB and run *install_mrtim.m*. Select the SPM12 folder and MR-TIM will be automatically installed in the correct folder. \
 Done!
 
