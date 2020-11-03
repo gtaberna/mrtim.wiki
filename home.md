@@ -34,7 +34,7 @@ Done!
 You can now call MR-TIM toolbox by typing `mrtim` in MATLAB Command Window (make sure SPM12 is added to the path). \
 A dedicated window along with the SPM batch editor will automatically appear:
 
-<img src="https://github.com/gtaberna/mrtim/blob/master/user_manual/mrtim_win.png" alt="MR-TIM_toolbox" width="800"/>
+<img src="https://github.com/gtaberna/mrtim/blob/master/user_manual/mrtim_window.png" alt="MR-TIM_toolbox" width="800"/>
 
 ## Input files and parameters
 The batch editor provides a complete description of each input and parameter, as well as default values.
