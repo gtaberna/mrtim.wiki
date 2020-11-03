@@ -18,9 +18,6 @@
 * eyes
 * skin
 
-<img src="https://github.com/gtaberna/mrtim/blob/master/user_manual/mrtim_segm.png" alt="MR-TIM_segmentation" width="800"/>
-
-
 ## Software requirements
 
 MR-TIM requires MATLAB 2016b (MathWorks, [download here](https://www.mathworks.com/products/matlab.html)) or later versions. \
