@@ -45,8 +45,8 @@ Now, you have two options to initialize MR-TIM.
 ## Input files and parameters
 The Batch Editor provides a complete description of each input and parameter, as well as default values.
 
-* *Individual structural MR image*: the individual structural MR image to be processed (*.nii* format)
-* *Output directory*: the directory where the output image(s) will be saved
+* ***Individual structural MR image***: the individual structural MR image to be processed (*.nii* format)
+* ***Output directory***: the directory where the output image(s) will be saved
 
 #### Step 1: Image pre-processing
 * ***Resampling (mm)***: voxel dimension in mm (isotropic) for the resampled images
@@ -106,4 +106,10 @@ The Batch Editor provides a complete description of each input and parameter, as
 
 *Sample anatomy_prepro_segment.nii image*
 
+## Running time and disk space
+
+Running the whole MR-TIM pipeline will require about 20 min per MR image. \
+About 1.5 Gb of disk space is required to save all the outputs.
+
 <br /><img src="https://github.com/gtaberna/mrtim/blob/master/logo/mrtim_icon.png" alt="MR-TIM_icon" width="150"/>
+
