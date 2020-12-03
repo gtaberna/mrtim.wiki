@@ -31,13 +31,18 @@ You can download the latest version of MR-TIM from Github ([here](https://github
 Unzip *MRTIM* folder, if needed, then open MATLAB and run *install_mrtim.m*. Select the SPM12 folder and MR-TIM will be automatically installed in the correct folder. \
 Done!
 
-You can now call MR-TIM toolbox by typing `mrtim` in MATLAB Command Window (make sure SPM12 is added to the path). \
-A dedicated window along with the SPM batch editor will automatically appear:
+Now, you have two options to initialize MR-TIM.
+
+1. Directly call MR-TIM toolbox by typing `mrtim` in MATLAB Command Window (make sure *MRTIM* folder is added to the path). \
+A dedicated window along with the SPM Batch Editor will automatically appear:
 
 <img src="https://github.com/gtaberna/mrtim/blob/master/user_manual/mrtim_window.png" alt="MR-TIM_toolbox" width="800"/>
 
+2. Open SPM by typing `spm` in MATLAB Command Window (make sure SPM12 is added to the path), then click on *Batch* in the SPM Menu window. \
+Once the Batch Editor is open, click on *SPM* -> *Tools* -> *MRTIM* -> *Run*. You will get the list of input files and parameters in the Batch Editor window, as in the figure above. 
+
 ## Input files and parameters
-The batch editor provides a complete description of each input and parameter, as well as default values.
+The Batch Editor provides a complete description of each input and parameter, as well as default values.
 
 * *Individual structural MR image*: the individual structural MR image to be processed (*.nii* format)
 * *Output directory*: the directory where the output image(s) will be saved
