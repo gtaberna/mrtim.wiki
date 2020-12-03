@@ -3,3 +3,4 @@
 * [Installation and initialization](https://github.com/gtaberna/mrtim/wiki#installation-and-initialization)
 * [Input files and parameters](https://github.com/gtaberna/mrtim/wiki#input-files-and-parameters)
 * [Output files](https://github.com/gtaberna/mrtim/wiki#output-files)
+* [Running time and disk space](https://github.com/gtaberna/mrtim/wiki#running-time-and-disk-space)
